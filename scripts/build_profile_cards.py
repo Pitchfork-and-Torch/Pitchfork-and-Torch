@@ -31,6 +31,44 @@ LANG_COLOR = {
     "Dart": "#00B4AB",
 }
 
+# GitHub linguist colors for C, CSS, and PowerShell are too dark on these cards.
+BAR_TRACK = "#12131c"
+REPO_LIMIT = 1000
+
+
+def _channel(value: float) -> float:
+    return value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4
+
+
+def _luminance(color: str) -> float:
+    h = color.lstrip("#")
+    r, g, b = (int(h[i : i + 2], 16) / 255 for i in (0, 2, 4))
+    return 0.2126 * _channel(r) + 0.7152 * _channel(g) + 0.0722 * _channel(b)
+
+
+def _contrast(foreground: str, background: str) -> float:
+    hi = max(_luminance(foreground), _luminance(background))
+    lo = min(_luminance(foreground), _luminance(background))
+    return (hi + 0.05) / (lo + 0.05)
+
+
+def readable_color(color: str, background: str, minimum: float = 3.0) -> str:
+    """Lighten a language color until it clears non-text contrast on the card."""
+    if _contrast(color, background) >= minimum:
+        return color
+    h = color.lstrip("#")
+    r, g, b = (int(h[i : i + 2], 16) for i in (0, 2, 4))
+    for step in range(1, 21):
+        mix = step / 20
+        trial = "#{:02x}{:02x}{:02x}".format(
+            round(r + (255 - r) * mix),
+            round(g + (255 - g) * mix),
+            round(b + (255 - b) * mix),
+        )
+        if _contrast(trial, background) >= minimum:
+            return trial
+    return "#ffffff"
+
 FEATURED = [
     {
         "repo": "GrokLink-OS",
@@ -101,7 +139,7 @@ def pin_svg(title: str, desc: str, lang: str, stars: int, forks: int) -> str:
         f'font-family="Segoe UI, Ubuntu, Sans-Serif">{html.escape(line)}</text>'
         for i, line in enumerate(lines)
     )
-    color = LANG_COLOR.get(lang, ICON)
+    color = readable_color(LANG_COLOR.get(lang, ICON), BG)
     return f'''<svg width="400" height="120" viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
   <title>{html.escape(title)}</title>
   <rect width="400" height="120" rx="6" fill="{BG}"/>
@@ -155,7 +193,7 @@ def langs_svg(counts: list[tuple[str, int]]) -> str:
     for name, n in counts[:8]:
         pct = n / total
         w = max(8, int(365 * pct))
-        color = LANG_COLOR.get(name, ICON)
+        color = readable_color(LANG_COLOR.get(name, ICON), BAR_TRACK)
         label = f"{name} {pct * 100:.1f}%"
         bars.append(
             f'<text x="25" y="{y}" fill="{TEXT}" font-size="12" font-family="Segoe UI, Ubuntu, Sans-Serif">{html.escape(label)}</text>'
@@ -206,13 +244,19 @@ def main() -> None:
             "list",
             "Pitchfork-and-Torch",
             "--limit",
-            "100",
+            str(REPO_LIMIT),
             "--no-archived",
             "--source",
             "--json",
             "name,stargazerCount,forkCount,primaryLanguage,description,url",
         ]
     )
+    if isinstance(all_repos, list) and len(all_repos) >= REPO_LIMIT:
+        print(
+            f"repo list hit the {REPO_LIMIT} cap; stats would be short",
+            file=sys.stderr,
+        )
+        raise SystemExit(1)
 
     failed_pins = False
     for spec in FEATURED:
@@ -241,7 +285,7 @@ def main() -> None:
         lang = (r.get("primaryLanguage") or {}).get("name")
         if lang:
             lang_counts[lang] = lang_counts.get(lang, 0) + 1
-    ranked = sorted(lang_counts.items(), key=lambda kv: kv[1], reverse=True)
+    ranked = sorted(lang_counts.items(), key=lambda kv: (-kv[1], kv[0]))
 
     user = gh_json(["api", "users/Pitchfork-and-Torch"])
     prs = search_count("author:Pitchfork-and-Torch+type:pr")

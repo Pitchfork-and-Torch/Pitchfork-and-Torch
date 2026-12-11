@@ -70,7 +70,7 @@ def main() -> None:
         lines.pop()
 
     text = "\n".join(lines) + "\n"
-    OUT.write_text(text, encoding="utf-8")
+    OUT.write_text(text, encoding="utf-8", newline="\n")
     print(text)
     print(
         f"--- wrote {OUT} ({len(lines)} lines × {max(map(len, lines))} cols) "

@@ -5,8 +5,8 @@
 
 <a href="https://github.com/Pitchfork-and-Torch">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/dark_mode.svg?v=9">
-    <img alt="Pitchfork-and-Torch GitHub profile - neofetch-style system card" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/light_mode.svg?v=9" width="1480">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/dark_mode.svg?v=10">
+    <img alt="Pitchfork-and-Torch GitHub profile - neofetch-style system card" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/light_mode.svg?v=10" width="1480">
   </picture>
 </a>
 
@@ -169,19 +169,19 @@ Newest first. The badge row links one headline pull request per organization. Ev
 | **[Fl1pp3r69](https://github.com/Pitchfork-and-Torch/Fl1pp3r69)** | Manifest-driven Flipper Zero field ops. [site](https://fl1pp3r69.jonbailey.xyz/) |
 | **[SkyCache](https://github.com/Pitchfork-and-Torch/SkyCache)** | Community satellite content hub - receive-only FTA education/health offline WiFi · [site](https://skycache.jonbailey.xyz/) |
 | **[bias-noticer](https://github.com/Pitchfork-and-Torch/bias-noticer)** | They Live-inspired critical-reading Chrome extension. Rhetoric highlights, BYOK Grok, privacy-first. [demo](https://jonbailey.xyz/bias-noticer/) |
-| **[Apple-Notes-to-PDF](https://github.com/Pitchfork-and-Torch/Apple-Notes-to-PDF)** | Local Apple Notes → PDF / Markdown / HTML / JSON (no cloud) · [docs](https://pitchfork-and-torch.github.io/Apple-Notes-to-PDF/) |
+| **[Apple-Notes-to-PDF](https://github.com/Pitchfork-and-Torch/Apple-Notes-to-PDF)** | Local Apple Notes to PDF, Markdown, HTML, and JSON (no cloud) · [docs](https://github.com/Pitchfork-and-Torch/Apple-Notes-to-PDF/tree/main/docs) |
 | **[socialism-destroyer](https://github.com/Pitchfork-and-Torch/socialism-destroyer)** | Pro-America liberty argument engine (App 2.9.0 / KB 3.20.0). [live](https://destroyer.jonbailey.xyz/) |
 | **[ascent](https://github.com/Pitchfork-and-Torch/ascent)** | ASCII-successor agent wire. Wire Lab 4.0.1 Delay Hull. [live](https://ascent.jonbailey.xyz/) |
 | **[GrokForge](https://github.com/Pitchfork-and-Torch/GrokForge)** | Multi-agent public-goods marketplace. [live](https://grokforge.app/) |
 | **[TasteGraph](https://github.com/Pitchfork-and-Torch/TasteGraph-Skill)** | Local-first taste graph. [live](https://tastegraph.jonbailey.xyz/) |
-| **[wordfire](https://github.com/Pitchfork-and-Torch/wordfire)** | v2.3.1. Peer-to-peer campfire storytelling. [live](https://wordfire.jonbailey.xyz/) |
+| **[wordfire](https://github.com/Pitchfork-and-Torch/wordfire)** | v2.3.0. Peer-to-peer campfire storytelling. [live](https://wordfire.jonbailey.xyz/) |
 | **[SnipText](https://github.com/Pitchfork-and-Torch/SnipText)** | v2.0.1. Snip any screen region to clipboard text. [live](https://sniptext.jonbailey.xyz/) |
 | **[PokeBot](https://github.com/Pitchfork-and-Torch/pokebot)** | v4.0.0 Field Guide. Walk, identify, keep six. [live](https://pokebot.jonbailey.xyz/) |
 | **[Natal Atlas](https://github.com/Pitchfork-and-Torch/natal-atlas)** | v1.2.8. Cast a natal chart in the browser. Nothing is uploaded. [live](https://astrochart.jonbailey.xyz/) |
-| **[VeilScan](https://github.com/Pitchfork-and-Torch/VeilScan)** | v2.6.0. Local watermark detector and keyless decode. [live](https://veilscan.jonbailey.xyz/) |
+| **[VeilScan](https://github.com/Pitchfork-and-Torch/VeilScan)** | v2.9.0. Local watermark detector and keyless decode. [live](https://veilscan.jonbailey.xyz/) |
 | **[GrokSync](https://github.com/Pitchfork-and-Torch/groksync)** | v1.3.0. Self-hosted board so work context follows you across devices. [live](https://groksync.jonbailey.xyz/) |
 | **[X-Ray](https://github.com/Pitchfork-and-Torch/x-ray)** | v4.0.2 Grounded Reality. Spatial posts over a live camera, on-device only. [live](https://x-ray.jonbailey.xyz/) |
-| **[ColorChord](https://github.com/Pitchfork-and-Torch/colorchord)** | Circle of fifths mapped to hue. [site](https://colorchord.jonbailey.xyz/) · play bench v2.3.0 [play](https://play-colorchord.jonbailey.xyz/) |
+| **[ColorChord](https://colorchord.jonbailey.xyz/)** | Circle of fifths mapped to hue. Play bench v2.3.0 [play](https://play-colorchord.jonbailey.xyz/) |
 | **[Flickbean](https://github.com/Pitchfork-and-Torch/flickbean)** | v1.3.0. Browser game. Rub, do not tap. [live](https://flickbean.jonbailey.xyz/) |
 | **[INSTAR](https://github.com/Pitchfork-and-Torch/instar)** | Seven-molt school for Cicada 3301 tradecraft. [live](https://instar.jonbailey.xyz/) |
 | **[folio](https://github.com/Pitchfork-and-Torch/folio)** | v1.5.0. Night archive of research desks. [live](https://folio.jonbailey.xyz/) |
@@ -222,11 +222,11 @@ Newest first. The badge row links one headline pull request per organization. Ev
 | [netforge.jonbailey.xyz](https://netforge.jonbailey.xyz/) | NetForge |
 | [skycache.jonbailey.xyz](https://skycache.jonbailey.xyz/) | SkyCache |
 | [tastegraph.jonbailey.xyz](https://tastegraph.jonbailey.xyz/) | TasteGraph |
-| [wordfire.jonbailey.xyz](https://wordfire.jonbailey.xyz/) | Wordfire v2.3.1 |
+| [wordfire.jonbailey.xyz](https://wordfire.jonbailey.xyz/) | Wordfire v2.3.0 |
 | [sniptext.jonbailey.xyz](https://sniptext.jonbailey.xyz/) | SnipText v2.0.1 |
 | [pokebot.jonbailey.xyz](https://pokebot.jonbailey.xyz/) | PokeBot v4.0.0 Field Guide |
 | [astrochart.jonbailey.xyz](https://astrochart.jonbailey.xyz/) | Natal Atlas v1.2.8 |
-| [veilscan.jonbailey.xyz](https://veilscan.jonbailey.xyz/) | VeilScan v2.6.0 |
+| [veilscan.jonbailey.xyz](https://veilscan.jonbailey.xyz/) | VeilScan v2.9.0 |
 | [groksync.jonbailey.xyz](https://groksync.jonbailey.xyz/) | GrokSync v1.3.0 |
 | [x-ray.jonbailey.xyz](https://x-ray.jonbailey.xyz/) | X-Ray v4.0.2 Grounded Reality |
 | [colorchord.jonbailey.xyz](https://colorchord.jonbailey.xyz/) | ColorChord |
@@ -255,10 +255,10 @@ Focus: ............  network hardening · privacy · RF research · field ops ·
 <table>
   <tr>
     <td>
-      <img width="415" height="195" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/assets/stats/stats.svg?v=10" alt="GitHub stats" />
+      <img width="415" height="195" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/assets/stats/stats.svg?v=11" alt="GitHub stats" />
     </td>
     <td>
-      <img width="415" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/assets/stats/top-langs.svg?v=10" alt="Top languages" />
+      <img width="415" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/assets/stats/top-langs.svg?v=11" alt="Top languages" />
     </td>
   </tr>
 </table>
@@ -295,9 +295,10 @@ Focus: ............  network hardening · privacy · RF research · field ops ·
 <details>
 <summary><strong>How this profile is built</strong></summary>
 
-- **Banner:** neofetch-style SVG from local avatar + `scripts/build_svgs.py` (light/dark via `prefers-color-scheme`)
+- **Banner:** neofetch-style SVG from local avatar + `scripts/build_svgs.py` (light/dark via `prefers-color-scheme`). Uptime is counted from 2026-06-27.
 - **Views:** [shields.io](https://shields.io) endpoint. The count continues from the komarev total (464 on 2026-10-11) because GitHub's image proxy no longer fetches komarev.com.
 - **Pins / stats:** local tokyonight SVGs from `scripts/build_profile_cards.py` (no Vercel PAT)
-- **Snake:** [Platane/snk](https://github.com/Platane/snk) Action → `output` branch (`snake.yml`)
+- **Snake:** [Platane/snk](https://github.com/Platane/snk) Action to the `output` branch (`snake.yml`)
+- **Rebuild:** from the repo root, `python -m pip install -r requirements.txt`, then `python scripts/avatar_to_ascii.py` and `python scripts/build_svgs.py`. Refresh pins and stats with `python scripts/build_profile_cards.py` (needs the GitHub CLI, logged in).
 
 </details>

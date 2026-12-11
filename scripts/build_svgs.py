@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,6 +23,15 @@ PORTRAIT_W = COLS * 0.60 * ASCII_FONT
 PANEL_X = int(LEFT_X + PORTRAIT_W + 44)
 CARD_W = max(1480, PANEL_X + 720)
 CARD_H = 600
+
+# Public GitHub account created 2026-06-27. Count days at build time.
+JOINED = date(2026, 6, 27)
+
+
+def uptime_label(today: date | None = None) -> str:
+    today = today or date.today()
+    days = max(0, (today - JOINED).days)
+    return f"{days} days (since {JOINED.isoformat()})"
 
 
 def escape_line(s: str) -> str:
@@ -76,7 +86,7 @@ def build(theme: str) -> str:
         ("OS", "Windows 11 · Linux · macOS"),
         ("Host", "jonbailey.xyz"),
         ("Kernel", "Builder · Musician · Operator"),
-        ("Uptime", "25 days on GitHub"),
+        ("Uptime", uptime_label()),
         ("Shell", "PowerShell · bash · zsh"),
         ("IDE", "VS Code · Cursor · Grok"),
         ("Languages.Programming", "Python, JavaScript, Dart, C, Shell"),
@@ -148,8 +158,8 @@ def build(theme: str) -> str:
 def main() -> None:
     dark = build("dark")
     light = build("light")
-    (ROOT / "dark_mode.svg").write_text(dark, encoding="utf-8")
-    (ROOT / "light_mode.svg").write_text(light, encoding="utf-8")
+    (ROOT / "dark_mode.svg").write_text(dark, encoding="utf-8", newline="\n")
+    (ROOT / "light_mode.svg").write_text(light, encoding="utf-8", newline="\n")
     print(
         f"wrote dark_mode.svg + light_mode.svg | {len(LINES)}x{COLS} | "
         f"ascii={ASCII_FONT} panel={PANEL_FONT} card={CARD_W}"
