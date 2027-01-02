@@ -141,7 +141,7 @@ Newest first. The badge row links one headline pull request per organization. Ev
       </a>
     </td>
     <td>
-      <a href="https://github.com/Pitchfork-and-Torch/spectra-desk">
+      <a href="https://spectradesk.jonbailey.xyz/">
         <img width="400" height="120" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/assets/pins/spectra-desk.svg?v=11" alt="Spectra Desk" />
       </a>
     </td>
@@ -153,7 +153,7 @@ Newest first. The badge row links one headline pull request per organization. Ev
       </a>
     </td>
     <td>
-      <a href="https://github.com/Pitchfork-and-Torch/ghost-continuum">
+      <a href="https://ghost.jonbailey.xyz/">
         <img width="400" height="120" src="https://raw.githubusercontent.com/Pitchfork-and-Torch/Pitchfork-and-Torch/main/assets/pins/ghost-continuum.svg?v=10" alt="ghost-continuum" />
       </a>
     </td>
@@ -166,8 +166,8 @@ Newest first. The badge row links one headline pull request per organization. Ev
 | **[GrokLink Firmware](https://github.com/Pitchfork-and-Torch/GrokLink-Firmware)** | Flipper Zero agent overlay with gated RPC, missions, skills, and PC bridge (authorized research) |
 | **[NetForge](https://github.com/Pitchfork-and-Torch/netforge)** | Cross-OS network performance + security hardening (Windows / Linux / macOS) · [site](https://netforge.jonbailey.xyz/) |
 | **[trench-coat](https://github.com/Pitchfork-and-Torch/trench-coat)** | Legal-first multi-hop privacy cloak. [site](https://trenchcoat.jonbailey.xyz/) |
-| **[ghost-continuum](https://github.com/Pitchfork-and-Torch/ghost-continuum)** | Living digital immune system: Nexus, genomes, Home Shield, Merkle forensics. [site](https://ghost.jonbailey.xyz/) |
-| **[Spectra Desk](https://github.com/Pitchfork-and-Torch/spectra-desk)** | v10.0.3. Free Windows OSINT desk. The public web, as a brief. [site](https://spectradesk.jonbailey.xyz/) |
+| **[ghost-continuum](https://ghost.jonbailey.xyz/)** | Living digital immune system: Nexus, genomes, Home Shield, Merkle forensics. |
+| **[Spectra Desk](https://spectradesk.jonbailey.xyz/)** | v10.0.3. Free Windows OSINT desk. The public web, as a brief. |
 | **[Fl1pp3r69](https://github.com/Pitchfork-and-Torch/Fl1pp3r69)** | Manifest-driven Flipper Zero field ops. [site](https://fl1pp3r69.jonbailey.xyz/) |
 | **[SkyCache](https://github.com/Pitchfork-and-Torch/SkyCache)** | Community satellite content hub - receive-only FTA education/health offline WiFi · [site](https://skycache.jonbailey.xyz/) |
 | **[bias-noticer](https://github.com/Pitchfork-and-Torch/bias-noticer)** | They Live-inspired critical-reading Chrome extension. Rhetoric highlights, BYOK Grok, privacy-first. [demo](https://jonbailey.xyz/bias-noticer/) |
